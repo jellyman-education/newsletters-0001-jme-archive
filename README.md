@@ -1,20 +1,12 @@
-# Jellyman Education — Newsletter Archive
+# Jellyman Education — Newsletter Repository
 
-Each approved issue lives in a single folder named `YYYY-MM-DD_Title of Newsletter` (creation date in Australia/Sydney). Do not rename or delete previously sent assets; email recipients depend on their public URLs.
+## Active newsletters
 
-| Date | Newsletter | Kit HTML |
-|---|---|---|
-| 2026-12-31 | [Getting Hired Is a Marketing Exercise](2026-12-31_Getting%20Hired%20Is%20a%20Marketing%20Exercise/) | [HTML block](2026-12-31_Getting%20Hired%20Is%20a%20Marketing%20Exercise/kit-html-block.html) |
-| 2026-12-31 | [Your Portfolio Needs a Story](2026-12-31_Your%20Portfolio%20Needs%20a%20Story/) | [HTML block](2026-12-31_Your%20Portfolio%20Needs%20a%20Story/kit-html-block.html) |
-| 2026-12-31 | [Stop Building Before Asking Why](2026-12-31_Stop%20Building%20Before%20Asking%20Why/) | [HTML block](2026-12-31_Stop%20Building%20Before%20Asking%20Why/kit-html-block.html) |
-| 2026-12-31 | [Learn SQL Like an Analyst](2026-12-31_Learn%20SQL%20Like%20an%20Analyst/) | [HTML block](2026-12-31_Learn%20SQL%20Like%20an%20Analyst/kit-html-block.html) |
-| 2026-12-31 | [Excel Is More Than Formulas](2026-12-31_Excel%20Is%20More%20Than%20Formulas/) | [HTML block](2026-12-31_Excel%20Is%20More%20Than%20Formulas/kit-html-block.html) |
-| 2026-12-31 | [Tell Stories, Not Dashboard Tours](2026-12-31_Tell%20Stories%2C%20Not%20Dashboard%20Tours/) | [HTML block](2026-12-31_Tell%20Stories%2C%20Not%20Dashboard%20Tours/kit-html-block.html) |
-| 2026-12-31 | [Turn AI Prompts Into Workflows](2026-12-31_Turn%20AI%20Prompts%20Into%20Workflows/) | [HTML block](2026-12-31_Turn%20AI%20Prompts%20Into%20Workflows/kit-html-block.html) |
-| 2026-12-31 | [GitHub Is Your Project History](2026-12-31_GitHub%20Is%20Your%20Project%20History/) | [HTML block](2026-12-31_GitHub%20Is%20Your%20Project%20History/kit-html-block.html) |
-| 2026-12-31 | [Build Your First Analyst App](2026-12-31_Build%20Your%20First%20Analyst%20App/) | [HTML block](2026-12-31_Build%20Your%20First%20Analyst%20App/kit-html-block.html) |
-| 2026-12-31 | [Experimentation Needs Business Thinking](2026-12-31_Experimentation%20Needs%20Business%20Thinking/) | [HTML block](2026-12-31_Experimentation%20Needs%20Business%20Thinking/kit-html-block.html) |
-| 2026-12-31 | [Speak Like a Business Analyst](2026-12-31_Speak%20Like%20a%20Business%20Analyst/) | [HTML block](2026-12-31_Speak%20Like%20a%20Business%20Analyst/kit-html-block.html) |
+No active newsletters yet. New approved issues will be stored in folders named `YYYY-MM-DD_Title of Newsletter` (creation date in Australia/Sydney).
+
+## Archive
+
+[Archived AI-generated newsletters (11 issues)](archive/) — the previous drafts from 31 December 2026, retained for reference.
 
 ## Publishing workflow
 
@@ -24,3 +16,5 @@ Each approved issue lives in a single folder named `YYYY-MM-DD_Title of Newslett
 4. Keep a complete `newsletter.html` with Kit merge tags, plus a `kit-html-block.html` for a Kit template that supplies its own footer.
 5. Add the issue to this index, verify the image paths, and send a Kit test email before broadcasting.
 6. Publish only approved newsletters and their artwork, never subscriber details or private drafts.
+
+Keep previously sent image URLs stable; do not move or delete assets used by delivered emails.
