@@ -1,18 +1,45 @@
 # From Data Analyst to Agent Orchestrator
 
-**Status:** Retro Arcade selected as the final design; Classic Gold CTA. Publication settings prepared; sending not confirmed.
+**Design:** Retro Arcade  
+**CTA:** Classic Gold  
+**Status:** Final publication package; sending not confirmed.
 
-**Subject:** Is AI Replacing Data Analysts?
+## Kit Marketing — Final Newsletter Settings
 
-**Preview:** The analyst role isn't disappearing. It's evolving into something far more exciting.
+### Email settings
 
-## Final publication package
+| Field | Copy and paste |
+| --- | --- |
+| Subject line | Is AI Replacing Data Analysts? |
+| Preview text | The analyst role isn't disappearing. It's evolving into something far more exciting. |
 
-- [Retro Arcade Kit HTML block](02-retro-arcade/kit-html-block.html)
-- [Retro Arcade full email](02-retro-arcade/newsletter.html)
-- [400 × 300 px PNG thumbnail](assets/02-retro-arcade-thumbnail.png)
-- [Kit publication settings and SEO fields](kit-publishing-settings.md)
+### Newsletter feed settings
 
-The three unselected variants have been moved to the [design archive](../archive/2027-01-01_From%20Data%20Analyst%20to%20Agent%20Orchestrator/) for reference.
+![Retro Arcade newsletter thumbnail — From Data Analyst to Agent Orchestrator](assets/02-retro-arcade-thumbnail.png)
 
-Artwork is individually hosted under [assets](assets/). HTML blocks assume Kit supplies the unsubscribe and address footer. Full email files include required Kit tags. No broadcast has been performed or verified by this workflow.
+**Thumbnail:** [Download PNG (400 × 300 px)](assets/02-retro-arcade-thumbnail.png)
+
+| Field | Recommended value |
+| --- | --- |
+| Alt text | Data analyst orchestrating AI agents |
+| Categories | Data Analytics, Artificial Intelligence, Career Development |
+| Only display for paying subscribers | Off (recommended) |
+| Set as featured on newsletter site | On (recommended) |
+
+### SEO settings
+
+| Field | Copy and paste |
+| --- | --- |
+| Post title | From Data Analyst to Agent Orchestrator |
+| Post URL slug | from-data-analyst-to-agent-orchestrator |
+| Meta description | Is data analytics still worth pursuing in the age of AI? Discover how analysts are evolving into agent orchestrators and why fundamentals matter. |
+
+## Newsletter HTML
+
+- [Kit HTML block — copy into Kit](02-retro-arcade/kit-html-block.html)
+- [Full email HTML with Kit tags](02-retro-arcade/newsletter.html)
+- [Newsletter artwork](assets/)
+
+The HTML block assumes Kit supplies the unsubscribe and address footer. The full email includes required Kit tags. These settings are prepared for manual entry in Kit; no broadcast has been performed or verified by this workflow.
+
+The three unselected variants are retained in the [design archive](../archive/2027-01-01_From%20Data%20Analyst%20to%20Agent%20Orchestrator/) for reference.
