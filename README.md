@@ -4,6 +4,10 @@
 
 No active newsletters yet. New approved issues will be stored in folders named `YYYY-MM-DD_Title of Newsletter` (creation date in Australia/Sydney).
 
+## Approved designs awaiting Kit test
+
+- [2027-01-01_From Data Analyst to Agent Orchestrator](2027-01-01_From%20Data%20Analyst%20to%20Agent%20Orchestrator/) — four illustrated variants (Editorial, Retro Arcade, Comic Book and Mission Control). Test only; not sent.
+
 ## Archive
 
 [Archived AI-generated newsletters (11 issues)](archive/) — the previous drafts from 31 December 2026, retained for reference.
