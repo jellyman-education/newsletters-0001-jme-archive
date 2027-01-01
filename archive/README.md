@@ -16,6 +16,10 @@ These 11 AI-generated issues were created on 31 December 2026 and archived on 1 
 | 2026-12-31 | [Experimentation Needs Business Thinking](2026-12-31_Experimentation%20Needs%20Business%20Thinking/) | [HTML block](2026-12-31_Experimentation%20Needs%20Business%20Thinking/kit-html-block.html) |
 | 2026-12-31 | [Speak Like a Business Analyst](2026-12-31_Speak%20Like%20a%20Business%20Analyst/) | [HTML block](2026-12-31_Speak%20Like%20a%20Business%20Analyst/kit-html-block.html) |
 
+## Archived alternate designs
+
+- 2027-01-01 — [From Data Analyst to Agent Orchestrator](2027-01-01_From%20Data%20Analyst%20to%20Agent%20Orchestrator/) — Editorial, Comic Book and Mission Control; not the selected publication design.
+
 ## Publishing workflow
 
 1. Create a dated issue folder with the exact approved title.
