@@ -4,9 +4,9 @@
 
 No active newsletters yet. New approved issues will be stored in folders named `YYYY-MM-DD_Title of Newsletter` (creation date in Australia/Sydney).
 
-## Approved designs awaiting Kit test
+## Approved issues awaiting publication
 
-- [2027-01-01_From Data Analyst to Agent Orchestrator](2027-01-01_From%20Data%20Analyst%20to%20Agent%20Orchestrator/) — four illustrated variants (Editorial, Retro Arcade, Comic Book and Mission Control). Test only; not sent.
+- [2027-01-01_From Data Analyst to Agent Orchestrator](2027-01-01_From%20Data%20Analyst%20to%20Agent%20Orchestrator/) — **Retro Arcade selected**, Classic Gold CTA, Kit thumbnail and publication settings included. Three alternate designs retained. Sending not confirmed.
 
 ## Archive
 
