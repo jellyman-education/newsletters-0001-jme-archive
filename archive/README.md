@@ -18,6 +18,8 @@ These 11 AI-generated issues were created on 31 December 2026 and archived on 1 
 
 ## Archived alternate designs
 
+- 2027-01-01 — [You’ll Never Know Everything](2027-01-01_You%E2%80%99ll%20Never%20Know%20Everything/) — Editorial, Retro Arcade and Comic; Vintage Space selected for publication.
+
 - 2027-01-01 — [The One-Person Analytics Team](2027-01-01_The%20One-Person%20Analytics%20Team/) — Editorial, Retro Arcade and Mission Control; Comic Book selected for publication.
 
 - 2027-01-01 — [How I’d Become a Data Analyst in 2027](2027-01-01_How%20I%E2%80%99d%20Become%20a%20Data%20Analyst%20in%202027/) — Retro Arcade, Comic Book and Mission Control; Editorial selected for publication.
