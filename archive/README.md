@@ -18,6 +18,8 @@ These 11 AI-generated issues were created on 31 December 2026 and archived on 1 
 
 ## Archived alternate designs
 
+- 2027-01-01 — [How I’d Become a Data Analyst in 2027](2027-01-01_How%20I%E2%80%99d%20Become%20a%20Data%20Analyst%20in%202027/) — Retro Arcade, Comic Book and Mission Control; Editorial selected for publication.
+
 - 2027-01-01 — [From Data Analyst to Agent Orchestrator](2027-01-01_From%20Data%20Analyst%20to%20Agent%20Orchestrator/) — Editorial, Comic Book and Mission Control; not the selected publication design.
 
 ## Publishing workflow
