@@ -6,11 +6,15 @@ No active newsletters yet. New approved issues will be stored in folders named `
 
 ## Approved issues awaiting publication
 
+- [2027-01-01_The One-Person Analytics Team](2027-01-01_The%20One-Person%20Analytics%20Team/) — **Comic Book selected**, Classic Gold CTA, Kit thumbnail and publication settings included. Three alternate designs retained in the [archive](archive/2027-01-01_The%20One-Person%20Analytics%20Team/). Sending not confirmed.
+
 - [2027-01-01_How I’d Become a Data Analyst in 2027](2027-01-01_How%20I%E2%80%99d%20Become%20a%20Data%20Analyst%20in%202027/) — **Modern Editorial selected**, Classic Gold CTA, Kit thumbnail and publication settings included. Three alternate designs retained in the [archive](archive/2027-01-01_How%20I%E2%80%99d%20Become%20a%20Data%20Analyst%20in%202027/). Sending not confirmed.
 
 - [2027-01-01_From Data Analyst to Agent Orchestrator](2027-01-01_From%20Data%20Analyst%20to%20Agent%20Orchestrator/) — **Retro Arcade selected**, Classic Gold CTA, Kit thumbnail and publication settings included. Three alternate designs moved to the [archive](archive/2027-01-01_From%20Data%20Analyst%20to%20Agent%20Orchestrator/). Sending not confirmed.
 
 ## Archive
+
+[Archived One-Person Analytics Team alternate designs](archive/2027-01-01_The%20One-Person%20Analytics%20Team/) — Editorial, Retro Arcade and Mission Control.
 
 [Archived Data Analyst 2027 alternate designs](archive/2027-01-01_How%20I%E2%80%99d%20Become%20a%20Data%20Analyst%20in%202027/) — Retro Arcade, Comic Book and Mission Control.
 
@@ -28,3 +32,4 @@ No active newsletters yet. New approved issues will be stored in folders named `
 6. Publish only approved newsletters and their artwork, never subscriber details or private drafts.
 
 Keep previously sent image URLs stable; do not move or delete assets used by delivered emails.
+

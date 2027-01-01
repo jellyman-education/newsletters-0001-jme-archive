@@ -18,6 +18,8 @@ These 11 AI-generated issues were created on 31 December 2026 and archived on 1 
 
 ## Archived alternate designs
 
+- 2027-01-01 — [The One-Person Analytics Team](2027-01-01_The%20One-Person%20Analytics%20Team/) — Editorial, Retro Arcade and Mission Control; Comic Book selected for publication.
+
 - 2027-01-01 — [How I’d Become a Data Analyst in 2027](2027-01-01_How%20I%E2%80%99d%20Become%20a%20Data%20Analyst%20in%202027/) — Retro Arcade, Comic Book and Mission Control; Editorial selected for publication.
 
 - 2027-01-01 — [From Data Analyst to Agent Orchestrator](2027-01-01_From%20Data%20Analyst%20to%20Agent%20Orchestrator/) — Editorial, Comic Book and Mission Control; not the selected publication design.
@@ -30,3 +32,4 @@ These 11 AI-generated issues were created on 31 December 2026 and archived on 1 
 4. Keep a complete `newsletter.html` with Kit merge tags, plus a `kit-html-block.html` for a Kit template that supplies its own footer.
 5. Add the issue to this index, verify the image paths, and send a Kit test email before broadcasting.
 6. Publish only approved newsletters and their artwork, never subscriber details or private drafts.
+
