@@ -2,6 +2,15 @@
 
 **Selected:** D05 / P04 / L04 — Technical Blueprint / Desert Sunset / Extended (241 editorial words). Classic Gold CTA. Approved for packaging; email sending not confirmed.
 
+<details>
+<summary>View full selected newsletter screenshot (D05 / P04 / L04)</summary>
+
+![What Is SQL? — Technical Blueprint, Desert Sunset, Extended](assets/newsletter-preview.jpg)
+
+[Open full-size newsletter screenshot](assets/newsletter-preview.jpg)
+
+</details>
+
 ## 1. Subject line
 
 ```text
