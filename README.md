@@ -6,6 +6,8 @@ No active newsletters yet. New approved issues will be stored in folders named `
 
 ## Approved issues awaiting publication
 
+- [2027-01-02_Your First 90 Days as a Data Analyst](2027-01-02_Your%20First%2090%20Days%20as%20a%20Data%20Analyst/) — **D07 / P01 / L02: Art Deco / Style Default / Expanded selected**, Classic Gold CTA, Kit thumbnail and publication settings included. Interactive alternatives retained in the [archive](archive/2027-01-02_Your%20First%2090%20Days%20as%20a%20Data%20Analyst/). Sending not confirmed.
+
 - [2027-01-02_What Is SQL](2027-01-02_What%20Is%20SQL/) — **D05 / P04 / L04: Technical Blueprint / Desert Sunset / Extended selected**, Classic Gold CTA, Kit thumbnail and publication settings included. Interactive alternatives retained in the [archive](archive/2027-01-02_What%20Is%20SQL/). Sending not confirmed.
 
 - [2027-01-02_AI Skills, Agents & Workflows Explained](2027-01-02_AI%20Skills%2C%20Agents%20%26%20Workflows%20Explained/) — **Vintage Space selected**, Classic Gold CTA, Kit thumbnail and publication settings included. Three alternate designs retained in the [archive](archive/2027-01-02_AI%20Skills%2C%20Agents%20%26%20Workflows%20Explained/). Sending not confirmed.
@@ -19,6 +21,8 @@ No active newsletters yet. New approved issues will be stored in folders named `
 - [2027-01-01_From Data Analyst to Agent Orchestrator](2027-01-01_From%20Data%20Analyst%20to%20Agent%20Orchestrator/) — **Retro Arcade selected**, Classic Gold CTA, Kit thumbnail and publication settings included. Three alternate designs moved to the [archive](archive/2027-01-01_From%20Data%20Analyst%20to%20Agent%20Orchestrator/). Sending not confirmed.
 
 ## Archive
+
+[Archived Your First 90 Days gallery](archive/2027-01-02_Your%20First%2090%20Days%20as%20a%20Data%20Analyst/) — 400 combinations; 399 unselected.
 
 [Archived What Is SQL? gallery](archive/2027-01-02_What%20Is%20SQL/) — 400 design, palette and article length combinations; 399 unselected.
 

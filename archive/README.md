@@ -18,6 +18,8 @@ These 11 AI-generated issues were created on 31 December 2026 and archived on 1 
 
 ## Archived alternate designs
 
+- 2027-01-02 — [Your First 90 Days as a Data Analyst](2027-01-02_Your%20First%2090%20Days%20as%20a%20Data%20Analyst/) — interactive gallery of 400 logical combinations; **D07 / P01 / L02 Art Deco / Style Default / Expanded** selected for publication.
+
 - 2027-01-02 — [What Is SQL?](2027-01-02_What%20Is%20SQL/) — interactive gallery of 400 logical combinations; **D05 / P04 / L04 Technical Blueprint / Desert Sunset / Extended** selected for publication.
 
 - 2027-01-02 — [AI Skills, Agents & Workflows Explained](2027-01-02_AI%20Skills%2C%20Agents%20%26%20Workflows%20Explained/) — Editorial, Comic and Retro Arcade; Vintage Space selected for publication.
