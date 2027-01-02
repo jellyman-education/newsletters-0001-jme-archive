@@ -6,6 +6,8 @@ No active newsletters yet. New approved issues will be stored in folders named `
 
 ## Approved issues awaiting publication
 
+- [2027-01-02_You’re New to Data, Not New to Work](2027-01-02_You%E2%80%99re%20New%20to%20Data%2C%20Not%20New%20to%20Work/README.md) — **D07 / P05 / L03: Art Deco / Lavender Dream / More Detail**, randomly selected with authorisation. Kit HTML, thumbnail, image preview and publication settings included. Sending not confirmed.
+
 - [2027-01-02_Your Career Is Not a Straight Line](2027-01-02_Your%20Career%20Is%20Not%20a%20Straight%20Line/) — **D06 / P05 / L01: Storybook / Lavender Dream / Original selected**, Classic Gold CTA, Kit thumbnail and publication settings included. Interactive alternatives retained in the [archive](archive/2027-01-02_Your%20Career%20Is%20Not%20a%20Straight%20Line/). Sending not confirmed.
 
 - [2027-01-02_Rejection Is Just Another Data Point](2027-01-02_Rejection%20Is%20Just%20Another%20Data%20Point/) — **D03 / P01 / L04: Comic / Style Default / Extended selected**, Classic Gold CTA, Kit thumbnail and publication settings included. Interactive alternatives retained in the [archive](archive/2027-01-02_Rejection%20Is%20Just%20Another%20Data%20Point/). Sending not confirmed.
