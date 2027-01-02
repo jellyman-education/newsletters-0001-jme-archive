@@ -4,6 +4,15 @@
 
 **Publication status:** Approved for Kit preparation; sending not confirmed.
 
+<details>
+<summary>View full newsletter preview</summary>
+
+![Full newsletter preview — Comic, Style Default, Extended](assets/newsletter-preview.jpg)
+
+*Full-length offline HTML render. The approved Kit HTML is unchanged; browser/email-client spacing and button styling may differ.*
+
+</details>
+
 ## 1. Subject line
 
 ```text
